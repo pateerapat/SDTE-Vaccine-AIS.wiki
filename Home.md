@@ -20,10 +20,3 @@ https://nanazaki.atlassian.net/jira/software/projects/SE/boards/3
 ```docker```
 ```jenkins```
 
-# Acceptance test
-| Case No.  | Case Name | Case description  | Expected result | Test Result |
-| ------------- | ------------- |  ------------- | ------------ | ------------ |
-| 1 |  | ค้นหาคณะที่ต้องการ | แสดงข้อมูลที่ตรงกับคณะที่เลือก|   |
-| 2 |Search time  | ค้นหารอบที่เปิดรับ | แสดงข้อมูลที่ตรงกับรอบที่ค้นหา|   |
-| 3 |Search program  | ค้นหาจากโครงการ | แสดงข้อมูลที่ตรงกับโครงการที่เลือก|   |
-| 4 |Search inter  | ค้นหาจากหลักสูตร| แสดงข้อมูลที่หลักสูตรตรงกับที่ค้นหา|   |
